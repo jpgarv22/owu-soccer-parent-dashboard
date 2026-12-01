@@ -1,24 +1,8 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-11-30T22:36:50.607195+00:00",
+  "updated": "2026-12-01T11:52:03.278668+00:00",
   "daysCollected": 30,
   "events": [
-    {
-      "date": "2026-11-30",
-      "title": "Light the Hudler Tree!",
-      "startTime": "6 p.m.",
-      "endTime": "6:30 p.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/owu-students-light-the-hudler-tree/2026-11-30/"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Cup-Full of Gratitude",
-      "startTime": "8 a.m.",
-      "endTime": "10 a.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/owu-students-cup-full-of-gratitude/2026-11-30/"
-    },
     {
       "date": "2026-12-01",
       "title": "2026 Holiday Party",
