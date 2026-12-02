@@ -1,24 +1,8 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-12-01T11:52:03.278668+00:00",
+  "updated": "2026-12-02T10:54:39.936780+00:00",
   "daysCollected": 30,
   "events": [
-    {
-      "date": "2026-12-01",
-      "title": "2026 Holiday Party",
-      "startTime": "6:30 p.m.",
-      "endTime": "8:30 p.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/2026-holiday-party/2026-12-01/"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Karaoke Tuesday",
-      "startTime": "8 p.m.",
-      "endTime": "12 a.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/owu-students-karaoke-tuesday-2/2026-12-01/"
-    },
     {
       "date": "2026-12-02",
       "title": "Faith & Food Passport - Kitchen x Interfaith House Project.",
