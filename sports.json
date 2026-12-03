@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:29:22.632Z",
+  "updatedAt": "2026-12-03T21:32:10.291Z",
   "source": "https://battlingbishops.com",
   "videoHome": "https://www.northcoastnetwork.com/ohiowesleyan/",
   "availableSports": [
@@ -4231,8 +4231,8 @@
       "time": "6 p.m",
       "location": "Greencastle, Ind.",
       "site": "Away",
-      "watchUrl": "https://depauwtigers.com/sports/2022/8/5/depauw-video-player-2.aspx",
-      "statsUrl": "https://depauwtigers.com/sidearmstats/mbball/summary",
+      "watchUrl": "",
+      "statsUrl": "https://battlingbishops.com/sports/mens-basketball/stats/2026-27/depauw/boxscore/10281",
       "scheduleUrl": "https://battlingbishops.com/sports/mens-basketball/schedule/2026",
       "isoDate": "2026-12-02T12:00:00.000Z"
     },
@@ -4243,8 +4243,8 @@
       "time": "7 p.m",
       "location": "Delaware, Ohio Branch Rickey Arena",
       "site": "Home",
-      "watchUrl": "https://www.northcoastnetwork.com/ohiowesleyan/",
-      "statsUrl": "https://battlingbishops.com/sidearmstats/wbball/summary",
+      "watchUrl": "",
+      "statsUrl": "https://battlingbishops.com/sports/womens-basketball/stats/2026-27/wooster/boxscore/10344",
       "scheduleUrl": "https://battlingbishops.com/sports/womens-basketball/schedule/2026",
       "isoDate": "2026-12-02T12:00:00.000Z"
     },
