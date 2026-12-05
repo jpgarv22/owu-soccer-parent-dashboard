@@ -1,40 +1,8 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-12-04T17:58:58.796769+00:00",
+  "updated": "2026-12-05T00:58:39.300607+00:00",
   "daysCollected": 30,
   "events": [
-    {
-      "date": "2026-12-04",
-      "title": "The Burton Morgan Entrepreneurship Student Paper Competition",
-      "startTime": null,
-      "endTime": null,
-      "allDay": true,
-      "url": "https://www.owu.edu/calendars/details/the-burton-morgan-entrepreneurship-student-paper-competition/2026-12-04/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "OWU Fine Arts Winter Market",
-      "startTime": "6 p.m.",
-      "endTime": "9 p.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/owu-fine-arts-winter-market/2026-12-04/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "One-Acts Play Festival",
-      "startTime": "7:30 p.m.",
-      "endTime": "9:30 p.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/one-acts-play-festival/2026-12-04/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Perkins Observatory: Friday Evening Program",
-      "startTime": "8 p.m.",
-      "endTime": "10 p.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/perkins-observatory-friday-evening-program-40/2026-12-04/"
-    },
     {
       "date": "2026-12-06",
       "title": "Ross Art Museum: Ornament Making",
