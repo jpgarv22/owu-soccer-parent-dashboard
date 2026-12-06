@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:18:18.717Z",
+  "updatedAt": "2026-12-06T11:46:33.000Z",
   "source": "https://battlingbishops.com",
   "videoHome": "https://www.northcoastnetwork.com/ohiowesleyan/",
   "availableSports": [
@@ -4262,11 +4262,23 @@
     },
     {
       "sport": "Men's Swimming & Diving",
-      "opponent": "Kenyon & Youngstown State",
+      "opponent": "Kenyon",
       "date": "Dec 5 (Sat) 4 p.m.",
       "time": "4 p.m",
       "location": "Gambier, Ohio",
       "site": "Away",
+      "watchUrl": "",
+      "statsUrl": "",
+      "scheduleUrl": "https://battlingbishops.com/sports/mens-swimming-and-diving/schedule/2026",
+      "isoDate": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "sport": "Men's Swimming & Diving",
+      "opponent": "Youngstown State",
+      "date": "Dec 5 (Sat) 4 p.m.",
+      "time": "4 p.m",
+      "location": "Gambier, Ohio",
+      "site": "Home",
       "watchUrl": "",
       "statsUrl": "",
       "scheduleUrl": "https://battlingbishops.com/sports/mens-swimming-and-diving/schedule/2026",
@@ -4298,11 +4310,23 @@
     },
     {
       "sport": "Women's Swimming & Diving",
-      "opponent": "Kenyon & Youngstown State",
+      "opponent": "Kenyon",
       "date": "Dec 5 (Sat) 4 p.m.",
       "time": "4 p.m",
       "location": "Gambier, Ohio",
       "site": "Away",
+      "watchUrl": "",
+      "statsUrl": "",
+      "scheduleUrl": "https://battlingbishops.com/sports/womens-swimming-and-diving/schedule/2026",
+      "isoDate": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "sport": "Women's Swimming & Diving",
+      "opponent": "Youngstown State",
+      "date": "Dec 5 (Sat) 4 p.m.",
+      "time": "4 p.m",
+      "location": "Gambier, Ohio",
+      "site": "Home",
       "watchUrl": "",
       "statsUrl": "",
       "scheduleUrl": "https://battlingbishops.com/sports/womens-swimming-and-diving/schedule/2026",
