@@ -1,16 +1,8 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-12-10T09:38:51.023051+00:00",
+  "updated": "2026-12-11T03:28:47.290532+00:00",
   "daysCollected": 30,
   "events": [
-    {
-      "date": "2026-12-10",
-      "title": "Craft Night – Holiday Card Making",
-      "startTime": "6 p.m.",
-      "endTime": "11:59 p.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/owu-students-craft-night-holiday-card-making/2026-12-10/"
-    },
     {
       "date": "2026-12-11",
       "title": "Craft Night – Holiday Card Making",
@@ -66,6 +58,14 @@
       "endTime": "12 a.m.",
       "allDay": false,
       "url": "https://www.owu.edu/calendars/details/owu-students-karaoke-tuesday-2/2026-12-15/"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "2027 Red & Black Track Meet",
+      "startTime": "12:30 p.m.",
+      "endTime": "3 p.m.",
+      "allDay": false,
+      "url": "https://www.owu.edu/calendars/details/2027-red-black-track-meet/2027-01-09/"
     }
   ]
 }
