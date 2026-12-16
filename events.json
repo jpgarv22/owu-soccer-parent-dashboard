@@ -1,16 +1,8 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-12-15T05:08:59.533417+00:00",
+  "updated": "2026-12-16T01:12:23.917398+00:00",
   "daysCollected": 30,
   "events": [
-    {
-      "date": "2026-12-15",
-      "title": "Karaoke Tuesday",
-      "startTime": "8 p.m.",
-      "endTime": "12 a.m.",
-      "allDay": false,
-      "url": "https://www.owu.edu/calendars/details/owu-students-karaoke-tuesday-2/2026-12-15/"
-    },
     {
       "date": "2027-01-09",
       "title": "2027 Red & Black Track Meet",
