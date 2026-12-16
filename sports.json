@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:38:17.314Z",
+  "updatedAt": "2026-12-16T06:31:27.807Z",
   "source": "https://battlingbishops.com",
   "videoHome": "https://www.northcoastnetwork.com/ohiowesleyan/",
   "availableSports": [
@@ -4375,8 +4375,8 @@
       "time": "7:45 p.m",
       "location": "Angola, Ind.",
       "site": "Away",
-      "watchUrl": "",
-      "statsUrl": "",
+      "watchUrl": "https://www.miaasportsnetwork.com/tuthunder/",
+      "statsUrl": "https://trinethunder.com/sidearmstats/wbball/",
       "scheduleUrl": "https://battlingbishops.com/sports/womens-basketball/schedule/2026",
       "isoDate": "2026-12-18T12:00:00.000Z"
     },
@@ -4387,8 +4387,8 @@
       "time": "3 p.m",
       "location": "Grand Rapids, Mich.",
       "site": "Away",
-      "watchUrl": "",
-      "statsUrl": "",
+      "watchUrl": "https://www.youtube.com/watch?v=FaK_eLlnyeU",
+      "statsUrl": "https://calvinknights.com/sidearmstats/mbball/summary",
       "scheduleUrl": "https://battlingbishops.com/sports/mens-basketball/schedule/2026",
       "isoDate": "2026-12-19T12:00:00.000Z"
     },
@@ -4399,8 +4399,8 @@
       "time": "1 p.m",
       "location": "Angola, Ind.",
       "site": "Home",
-      "watchUrl": "",
-      "statsUrl": "",
+      "watchUrl": "https://www.miaasportsnetwork.com/tuthunder/",
+      "statsUrl": "https://trinethunder.com/sidearmstats/wbball/",
       "scheduleUrl": "https://battlingbishops.com/sports/womens-basketball/schedule/2026",
       "isoDate": "2026-12-19T12:00:00.000Z"
     },
@@ -4411,20 +4411,20 @@
       "time": "6 p.m",
       "location": "Westerville, Ohio",
       "site": "",
-      "watchUrl": "",
-      "statsUrl": "",
+      "watchUrl": "https://www.flocollege.com/signup?redirect=/live/284537&utm_campaign=867471manchestervsohi&utm_medium=partner&utm_source=multiple&utm_content=signup&contract_id=0063m00000n3zlaaam&coverage_id=16250207&sp=conf-partner-k7p2",
+      "statsUrl": "https://otterbeincardinals.com/sidearmstats/mbball/summary",
       "scheduleUrl": "https://battlingbishops.com/sports/mens-basketball/schedule/2026",
       "isoDate": "2026-12-29T12:00:00.000Z"
     },
     {
       "sport": "Women's Basketball",
       "opponent": "Ohio",
-      "date": "Dec 29 (Tue) 12 p.m.",
+      "date": "Dec 29 (Tue) 12 p.m. ESPN+",
       "time": "12 p.m",
       "location": "Athens, Ohio",
       "site": "Away",
-      "watchUrl": "",
-      "statsUrl": "",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/1d593a15-91da-4872-8113-8d5762a8982b",
+      "statsUrl": "https://stats.statbroadcast.com/broadcast/?id=691185",
       "scheduleUrl": "https://battlingbishops.com/sports/womens-basketball/schedule/2026",
       "isoDate": "2026-12-29T12:00:00.000Z"
     },
@@ -4435,8 +4435,8 @@
       "time": "6 p.m",
       "location": "Westerville, Ohio",
       "site": "",
-      "watchUrl": "",
-      "statsUrl": "",
+      "watchUrl": "https://www.flocollege.com/signup?redirect=/live/284391&utm_campaign=867475ohiowesleyanvsg&utm_medium=partner&utm_source=multiple&utm_content=signup&contract_id=0063m00000n3zlaaam&coverage_id=16249996&sp=conf-partner-k7p2",
+      "statsUrl": "https://otterbeincardinals.com/sidearmstats/mbball/summary",
       "scheduleUrl": "https://battlingbishops.com/sports/mens-basketball/schedule/2026",
       "isoDate": "2026-12-30T12:00:00.000Z"
     },
