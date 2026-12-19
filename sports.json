@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:48:26.730Z",
+  "updatedAt": "2026-12-19T22:59:21.261Z",
   "source": "https://battlingbishops.com",
   "videoHome": "https://www.northcoastnetwork.com/ohiowesleyan/",
   "availableSports": [
@@ -4387,8 +4387,8 @@
       "time": "3 p.m",
       "location": "Grand Rapids, Mich.",
       "site": "Away",
-      "watchUrl": "https://www.youtube.com/watch?v=FaK_eLlnyeU",
-      "statsUrl": "https://calvinknights.com/sidearmstats/mbball/summary",
+      "watchUrl": "",
+      "statsUrl": "https://battlingbishops.com/sports/mens-basketball/stats/2026-27/calvin/boxscore/10284",
       "scheduleUrl": "https://battlingbishops.com/sports/mens-basketball/schedule/2026",
       "isoDate": "2026-12-19T12:00:00.000Z"
     },
@@ -4399,8 +4399,8 @@
       "time": "1 p.m",
       "location": "Angola, Ind.",
       "site": "Home",
-      "watchUrl": "https://www.miaasportsnetwork.com/tuthunder/",
-      "statsUrl": "https://trinethunder.com/sidearmstats/wbball/",
+      "watchUrl": "",
+      "statsUrl": "https://battlingbishops.com/sports/womens-basketball/stats/2026-27/hanover/boxscore/10347",
       "scheduleUrl": "https://battlingbishops.com/sports/womens-basketball/schedule/2026",
       "isoDate": "2026-12-19T12:00:00.000Z"
     },
