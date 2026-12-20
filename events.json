@@ -1,6 +1,6 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-12-19T22:09:50.661553+00:00",
+  "updated": "2026-12-20T00:58:35.015656+00:00",
   "daysCollected": 30,
   "events": [
     {
@@ -18,6 +18,14 @@
       "endTime": "1 p.m.",
       "allDay": false,
       "url": "https://www.owu.edu/calendars/details/chamber-music-connection-music-invitational/2027-01-17/"
+    },
+    {
+      "date": "2027-01-18",
+      "title": "34th Annual MLK Celebration",
+      "startTime": "9:45 a.m.",
+      "endTime": "11:45 a.m.",
+      "allDay": false,
+      "url": "https://www.owu.edu/calendars/details/34th-annual-mlk-celebration/2027-01-18/"
     }
   ]
 }
