@@ -1,6 +1,6 @@
 {
   "source": "https://www.owu.edu/calendars/",
-  "updated": "2026-12-24T22:55:58.399631+00:00",
+  "updated": "2026-12-25T03:07:56.448989+00:00",
   "daysCollected": 30,
   "events": [
     {
@@ -26,6 +26,22 @@
       "endTime": "11:45 a.m.",
       "allDay": false,
       "url": "https://www.owu.edu/calendars/details/34th-annual-mlk-celebration/2027-01-18/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Bishop Backers Winter Community Day and Delaware Expo 2027",
+      "startTime": "12 p.m.",
+      "endTime": "3 p.m.",
+      "allDay": false,
+      "url": "https://www.owu.edu/calendars/details/bishop-backers-winter-community-day-and-delaware-expo-2027/2027-01-23/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Ross Art Museum: Craft Supply Swap",
+      "startTime": "2 p.m.",
+      "endTime": "4 p.m.",
+      "allDay": false,
+      "url": "https://www.owu.edu/calendars/details/ross-art-museum-craft-supply-swap/2027-01-23/"
     }
   ]
 }
